@@ -1,0 +1,37 @@
+# Sensitive files
+credentials.json
+token.json
+*.env
+
+# API Keys
+config.ini
+
+# Output files
+*.xlsx
+*.xls
+candidate_results.*
+downloaded_resumes/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
